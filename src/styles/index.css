@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.ticker-track {
+  animation: ticker-scroll 22s linear infinite;
+  backface-visibility: hidden;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+
+@keyframes ticker-scroll {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+  }
+}
+
+
+
+@media (max-width: 639px) {
+  html, body, #root { width: 100%; min-width: 320px; overflow-x: clip; }
+  body { font-size: 15px; }
+  header .container { padding: 0.65rem 0.75rem; }
+  header .container > div:first-child { gap: 0.55rem; }
+  header img { width: 2.5rem; height: 2.5rem; flex: 0 0 auto; }
+  header h1 { max-width: min(58vw, 13rem); font-size: 0.82rem; line-height: 1.15; overflow-wrap: anywhere; }
+  header p { display: none; }
+  header .container > div:first-child > div { min-width: 0; }
+  header .container > div:last-child { gap: 0.25rem; flex: 0 0 auto; }
+  main > section[id] { scroll-margin-top: 5rem; padding-block: 3.75rem; }
+  #home { min-height: 100svh; padding-block: 6.5rem 3.5rem; }
+  #home .container { padding-top: 4.5rem; }
+  #home h1 { font-size: clamp(2.15rem, 9vw, 3rem); line-height: 1.08; letter-spacing: -0.035em; overflow-wrap: anywhere; }
+  #home p.text-xl { margin-bottom: 2rem; font-size: 1rem; line-height: 1.55; }
+  #home .mb-20 { margin-bottom: 3rem; }
+  #home .flex.flex-wrap.justify-center.gap-4 > div { width: 100%; max-width: 22rem; }
+  #home button { max-width: 100%; }
+  main > section[id] h2.text-4xl { font-size: clamp(1.8rem, 7.8vw, 2.35rem); line-height: 1.15; }
+  main > section[id] h3.text-3xl { font-size: clamp(1.45rem, 6vw, 1.8rem); line-height: 1.2; }
+  #events .grid-cols-3 { gap: 0.35rem; padding: 0.75rem; }
+  #events .grid-cols-3 .text-2xl { font-size: 1.15rem; }
+  #events .px-6.py-3 { padding: 0.6rem 0.9rem; }
+  button[title="Mobile preview"] { display: none; }
+  a[aria-label="Open or download the bKash app"] { right: 1rem; bottom: 10rem; width: 2.9rem; height: 2.9rem; }
+  a[aria-label="Chat on WhatsApp"] { right: 1rem; bottom: 6rem; width: 2.9rem; height: 2.9rem; }
+  footer button.fixed { right: 1rem; bottom: 1rem; width: 2.9rem; height: 2.9rem; }
+  button.fixed.bottom-4.left-4 { bottom: 1rem; left: 1rem; padding: 0.55rem 0.8rem; font-size: 0.75rem; }
+}
+@media (max-width: 380px) {
+  header h1 { max-width: min(54vw, 11rem); font-size: 0.76rem; }
+  #home h1 { font-size: clamp(2rem, 8.8vw, 2.5rem); }
+}

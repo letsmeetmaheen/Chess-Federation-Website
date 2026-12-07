@@ -1,0 +1,13 @@
+.vercel/
+node_modules/
+dist/
+
+.env*
+!.env.example
+!.env.*.example
+
+*.zip
+node.exe
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
