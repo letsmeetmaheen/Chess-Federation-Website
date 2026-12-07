@@ -1,7 +1,7 @@
 # ♟️ Association of Chess Players, Dinajpur, Bangladesh
 A modern, responsive and dynamic chess organization website developed for the **Association of Chess Players, Dinajpur, Bangladesh**.
 
-**Live Website:** https://chess-federation-website.vercel.app/
+**Live Website:** https://association-of-chess-players-dinajp.vercel.app/
 
 ## 🚀 Key Features
 
@@ -98,4 +98,4 @@ The platform aims to promote chess activities, connect players, showcase tournam
 
 **Developed with ♟️ and passion for Web Development.**
 
-**Live Project:** https://chess-federation-website.vercel.app/
+**Live Project:** https://association-of-chess-players-dinajp.vercel.app/
